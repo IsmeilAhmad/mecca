@@ -14,13 +14,13 @@ export default function Home() {
       <main className="w-full h-screen bg-black1 p-6">
         <div className="w-full container mx-auto flex-1 h-full">
           <div className="flex items-center justify-between gap-4">
-            <Link href={''} className="w-6 h-6 flex items-center justify-center"><Image src={"/icons/cross-icon.svg"} width={14} height={14} alt="no-img" /></Link>
+            <Link href={'/'} className="w-6 h-6 flex items-center justify-center"><Image src={"/icons/cross-icon.svg"} width={14} height={14} alt="no-img" /></Link>
             <div className="flex-1 w-full">
               <h4 className="text-white1 font-medium text-base leading-5">Receive</h4>
             </div>
             <Link
               onClick={() => setIsOpen(!isOpen)}
-              href={''} className="w-6 h-6 flex items-center justify-center"><Image src={"/icons/info-white.svg"} width={16} height={16} alt="no-img" /></Link>
+              href={'/'} className="w-6 h-6 flex items-center justify-center"><Image src={"/icons/info-white.svg"} width={16} height={16} alt="no-img" /></Link>
           </div>
           <div className="h-[calc(100%_-_24px)] flex items-center flex-col justify-between">
             <div className="flex-1 w-full flex items-center justify-center">
@@ -37,8 +37,8 @@ export default function Home() {
             <div className="w-full">
               <p className="text-gray1 font-normal text-xs leading-4 text-center">This Address is for receiving Solana assets only</p>
               <div className="grid gap-4 grid-cols-2 mt-4">
-                <Link href={''} className="flex items-center justify-center text-white1 font-semibold text-xs leading-4 gap-2 bg-gray2 rounded-full h-11"><Image src={"/icons/copy-white.svg"} width={16} height={16} alt="no-img" />Copy</Link>
-                <Link href={''} className="flex items-center justify-center text-white1 font-semibold text-xs leading-4 gap-2 bg-gray2 rounded-full h-11"><Image src={"/icons/share-icon.svg"} width={16} height={16} alt="no-img" />Share</Link>
+                <Link href={'/'} className="flex items-center justify-center text-white1 font-semibold text-xs leading-4 gap-2 bg-gray2 rounded-full h-11"><Image src={"/icons/copy-white.svg"} width={16} height={16} alt="no-img" />Copy</Link>
+                <Link href={'/'} className="flex items-center justify-center text-white1 font-semibold text-xs leading-4 gap-2 bg-gray2 rounded-full h-11"><Image src={"/icons/share-icon.svg"} width={16} height={16} alt="no-img" />Share</Link>
               </div>
             </div>
           </div>

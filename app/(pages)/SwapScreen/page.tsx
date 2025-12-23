@@ -28,7 +28,7 @@ export default function Home() {
           <div className="">
             <Tabs />
           </div>
-          <Link href={''} className="w-6 h-6 opacity-0 flex items-center justify-center"><Image src={"/icons/search.svg"} width={16} height={16} alt="no-img" /></Link>
+          <Link href={'/'} className="w-6 h-6 opacity-0 flex items-center justify-center"><Image src={"/icons/search.svg"} width={16} height={16} alt="no-img" /></Link>
         </div>
         {/**** SWAP TAB ****/}
         <div className="py-5">
@@ -44,7 +44,7 @@ export default function Home() {
           </div>
           <div className="flex items-center justify-center relative my-6">
             <div className="bg-blue1 w-full h-px absolute left-0 top-1/2 -translate-y-1/2"></div>
-            <Link href={''} className="bg-blue1 rounded-[20px] inline-flex relative z-50 items-center h-[26.52] border-[5px] border-solid border-black1 px-3"><Image src={"/icons/swap-icon.svg"} width={10} height={12} alt="no-img" /></Link>
+            <Link href={'/'} className="bg-blue1 rounded-[20px] inline-flex relative z-50 items-center h-[26.52] border-[5px] border-solid border-black1 px-3"><Image src={"/icons/swap-icon.svg"} width={10} height={12} alt="no-img" /></Link>
           </div>
           <div className="mb-8">
             <div className="flex items-center justify-between">
@@ -74,7 +74,7 @@ export default function Home() {
           </div>
           <div className="flex items-center justify-center relative my-6">
             <div className="bg-blue1 w-full h-px absolute left-0 top-1/2 -translate-y-1/2"></div>
-            <Link href={''} className="bg-blue1 rounded-[20px] inline-flex relative z-50 items-center h-[26.52] border-[5px] border-solid border-black1 px-3"><Image src={"/icons/swap-icon.svg"} width={10} height={12} alt="no-img" /></Link>
+            <Link href={'/'} className="bg-blue1 rounded-[20px] inline-flex relative z-50 items-center h-[26.52] border-[5px] border-solid border-black1 px-3"><Image src={"/icons/swap-icon.svg"} width={10} height={12} alt="no-img" /></Link>
           </div>
           <div className="mb-6">
             <div className="flex items-center justify-between">

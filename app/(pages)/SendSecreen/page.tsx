@@ -13,12 +13,12 @@ export default function Home() {
       <main className="w-full h-screen bg-black1 p-6">
         <div className="w-full container mx-auto flex-1 h-full">
           <div className="flex items-center justify-between gap-4">
-            <Link href={''} className="w-6 h-6 flex items-center justify-center"><Image src={"/icons/back-arrow.svg"} width={16} height={16} alt="no-img" /></Link>
+            <Link href={'/'} className="w-6 h-6 flex items-center justify-center"><Image src={"/icons/back-arrow.svg"} width={16} height={16} alt="no-img" /></Link>
             <div className="flex-1 w-full">
               <h4 className="text-white1 font-medium text-base leading-5">Select Recipient</h4>
             </div>
             <Link
-              href={''} className="w-6 h-6 flex items-center justify-center"><Image src={"/icons/ic-qr.svg"} width={24} height={24} alt="no-img" /></Link>
+              href={'/'} className="w-6 h-6 flex items-center justify-center"><Image src={"/icons/ic-qr.svg"} width={24} height={24} alt="no-img" /></Link>
           </div>
           <div className="mt-6">
             <form className="flex items-center gap-5">

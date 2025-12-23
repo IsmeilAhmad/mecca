@@ -16,7 +16,7 @@ export default function Home() {
               <h4 className="text-white1 font-medium text-base leading-5">Send to</h4>
             </div>
             <Link
-              href={''} className="w-6 h-6 opacity-0 flex items-center justify-center"><Image src={"/icons/ic-qr.svg"} width={24} height={24} alt="no-img" /></Link>
+              href={'/'} className="w-6 h-6 opacity-0 flex items-center justify-center"><Image src={"/icons/ic-qr.svg"} width={24} height={24} alt="no-img" /></Link>
           </div>
           <div className="mt-6">
             <div className="mt-5">
@@ -28,7 +28,7 @@ export default function Home() {
               </div>
               <form className="relative mt-[22px]">
                 <input type="text" className="border border-solid border-gray7 pr-12 rounded-[40px] h-10 w-full pl-4 text-white placeholder:text-gray1 font-normal text-xs leading-4 focus:ring-0 focus:outline-0" placeholder="Search & Select token" />
-                <Link className="flex items-center justify-center w-6 h-6 absolute top-1/2 -translate-y-1/2 right-4" href={''}><Image src={"/icons/search.svg"} width={12} height={12} alt="no-img" /></Link>
+                <Link className="flex items-center justify-center w-6 h-6 absolute top-1/2 -translate-y-1/2 right-4" href={'/'}><Image src={"/icons/search.svg"} width={12} height={12} alt="no-img" /></Link>
               </form>
               <div className="mt-[66px]">
                 <h4 className="text-gray1 font-semibold text-[54px] leading-11 flex items-end justify-center">0<span className="flex mb-0.5 ml-0.5 items-center justify-center text-[10px] leading-2.5">SOL</span></h4>
